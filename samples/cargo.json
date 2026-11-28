@@ -1,0 +1,34 @@
+[
+  {
+    "id": "C1",
+    "load": "TRX",
+    "part": "BL31",
+    "receiver": "D10",
+    "loaded_kg": 960,
+    "arrival_at": "2026-12-04T10:00:00+08:00"
+  },
+  {
+    "id": "C2",
+    "load": "TRX",
+    "part": "BL32",
+    "receiver": "D10",
+    "loaded_kg": 1140,
+    "arrival_at": "2026-12-04T10:00:00+08:00"
+  },
+  {
+    "id": "C3",
+    "load": "TRY",
+    "part": "GB01",
+    "receiver": "B20",
+    "loaded_kg": 1600,
+    "arrival_at": "2026-12-04T10:30:00+08:00"
+  },
+  {
+    "id": "C4",
+    "load": "TRZ",
+    "part": "GB02",
+    "receiver": "B20",
+    "loaded_kg": 1300,
+    "arrival_at": "2026-12-04T12:00:00+08:00"
+  }
+]

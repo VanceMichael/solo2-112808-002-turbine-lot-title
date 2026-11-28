@@ -1,0 +1,16 @@
+[
+  {
+    "id": "T1",
+    "physical_ref": "GB01",
+    "party": "B20",
+    "kind": "accepted",
+    "fact_at": "2026-12-04T10:30:00+08:00"
+  },
+  {
+    "id": "T2",
+    "physical_ref": "GB02",
+    "party": "B20",
+    "kind": "conveyed",
+    "fact_at": "2026-12-04T12:30:00+08:00"
+  }
+]

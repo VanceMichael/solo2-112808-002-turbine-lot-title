@@ -1,0 +1,38 @@
+[
+  {
+    "id": "GB01",
+    "auction": "A100",
+    "source": "T07",
+    "type": "gearbox",
+    "mass_kg": 1600,
+    "unit": "piece",
+    "rate_cents": 220000
+  },
+  {
+    "id": "GB02",
+    "auction": "A100",
+    "source": "T08",
+    "type": "gearbox",
+    "mass_kg": 1300,
+    "unit": "piece",
+    "rate_cents": 180000
+  },
+  {
+    "id": "BL31",
+    "auction": "A100",
+    "source": "T07",
+    "type": "glass",
+    "mass_kg": 960,
+    "unit": "kg",
+    "rate_cents": 240
+  },
+  {
+    "id": "BL32",
+    "auction": "A100",
+    "source": "T08",
+    "type": "glass",
+    "mass_kg": 1140,
+    "unit": "kg",
+    "rate_cents": 240
+  }
+]
